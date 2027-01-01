@@ -6,7 +6,7 @@ int main()
 {
     printf("Hello, World! ");
     int total_sum = 0;
-    for (int i = 1; i < 26; i++)
+    for (int i = 1; i < 1001; i++)
     {
         total_sum += i;
     }
